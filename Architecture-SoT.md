@@ -21,4 +21,15 @@
 4. Kernel commitet State.
 5. Renderer liest State.
 
+## Diagramm
+```mermaid
+flowchart LR
+  UI["UI Input"] --> STORE["Kernel Store"]
+  STORE --> CONTRACT["Contract Gates"]
+  CONTRACT --> REDUCER["Simulation Reducer"]
+  REDUCER --> PATCH["Allowed Patches"]
+  PATCH --> STORE
+  STORE --> RENDER["Renderer Read-Only"]
+```
+
 Source of truth: `docs/ARCHITECTURE.md`, `docs/ARCHITECTURE_SOT.md`

@@ -14,4 +14,14 @@
 ## Visual Regression
 - Playwright-Flow dokumentiert initiale Runtime-/Header-/Canvas-Stabilitaet.
 
+## Diagramm
+```mermaid
+flowchart TD
+  QUICK["test quick"] --> EVIDENCE["evidence runner"]
+  TRUTH["test truth"] --> EVIDENCE
+  FULL["test full"] --> EVIDENCE
+  VISUAL["test foundation visual"] --> EVIDENCE
+  EVIDENCE --> RESULT["registryStatus match"]
+```
+
 Source of truth: `tools/`, `tests/`, `docs/STATUS.md`

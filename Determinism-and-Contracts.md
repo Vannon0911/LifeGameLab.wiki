@@ -15,4 +15,15 @@
 - Slice B: MapSpec-Pipeline aktiv (`SET_MAPSPEC` -> compile -> `GEN_WORLD`).
 - Slice C: Minimal UI + Worker migration aktiv.
 
+## Diagramm
+```mermaid
+flowchart TD
+  ACTION["Dispatch Action"] --> SCHEMA["actionSchema"]
+  SCHEMA --> LIFE["actionLifecycle"]
+  LIFE --> MATRIX["mutationMatrix"]
+  MATRIX --> REDUCER["Reducer"]
+  REDUCER --> PATCHES["Patch Set"]
+  PATCHES --> STATE["Committed State"]
+```
+
 Source of truth: `docs/STATUS.md`, `src/project/contract/*`

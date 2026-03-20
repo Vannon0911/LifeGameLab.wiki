@@ -22,6 +22,16 @@ LifeGameLab ist ein deterministisches Browser-RTS mit einem Worker-First-Start.
 - Entscheidungen entstehen aus Konsequenz statt Menuefuehrung.
 - Gleiche Seeds + gleiche Inputs liefern denselben Simulationsverlauf.
 
+## Systemueberblick
+```mermaid
+flowchart LR
+  PLAYER["Player Input"] --> UI["UI Dispatch"]
+  UI --> KERNEL["Deterministic Kernel"]
+  KERNEL --> CONTRACTS["Contracts + Gates"]
+  CONTRACTS --> SIM["Simulation"]
+  SIM --> RENDER["Renderer"]
+```
+
 ## Aktueller Head (2026-03-20)
 - Slice-B-MapSpec-Baseline aktiv.
 - Slice-C-Minimal-UI aktiv.

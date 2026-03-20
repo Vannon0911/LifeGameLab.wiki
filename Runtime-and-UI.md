@@ -14,4 +14,14 @@
 - Default Web Persistence speichert `map` (inkl. `tilePlan`) und `meta`.
 - `world` und `sim` bleiben regenerierbar und werden nicht blind persistiert.
 
+## Diagramm
+```mermaid
+flowchart LR
+  INPUT["Canvas Input"] --> DISPATCH["Dispatch"]
+  DISPATCH --> TICK["Tick Loop 24 TPS"]
+  TICK --> SIM["Sim State"]
+  SIM --> RENDER["Visual Interpolation"]
+  SIM --> SAVE["Persist meta + map"]
+```
+
 Source of truth: `docs/STATUS.md`, `src/game/ui/*`, `src/kernel/store/persistence.js`
