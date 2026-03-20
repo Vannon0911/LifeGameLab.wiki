@@ -5,9 +5,12 @@ Willkommen im technischen Wiki von LifeGameLab.
 ## Einstieg
 - [Product SoT](./Product-SoT.md)
 - [Architecture SoT](./Architecture-SoT.md)
+- [Repository Structure and Module Map](./Repository-Structure-and-Module-Map.md)
 - [Determinism and Contracts](./Determinism-and-Contracts.md)
 - [Runtime and UI](./Runtime-and-UI.md)
 - [Testing and Evidence](./Testing-and-Evidence.md)
+- [Playwright Debug Loop and Visual Testing](./Playwright-Debug-Loop-and-Visual-Testing.md)
+- [LLM Governance and Preflight System](./LLM-Governance-and-Preflight-System.md)
 - [Workflow and Contribution](./Workflow-and-Contribution.md)
 - [Roadmap](./Roadmap.md)
 - [Glossary](./Glossary.md)
